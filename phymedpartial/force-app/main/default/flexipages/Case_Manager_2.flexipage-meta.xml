@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>allowChanges</name>
+                    <value>true</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>linkedToDesignKit</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>marginBottom</name>
+                    <value>0</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>marginLeft</name>
+                    <value>0</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>marginRight</name>
+                    <value>0</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>marginTop</name>
+                    <value>0</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>richTextValue</name>
+                    <value>Hi {{{Recipient.FirstName}}},&lt;br /&gt;
+&lt;br /&gt;
+To provide the best service possible for your firm and clients when working with PhysMED, we provide a single point of contact for all patient-related communications. My name is&amp;nbsp;{{{Sender.FirstName}}}, and I&amp;rsquo;ll be the Case Manager working with all of {{{Recipient.Company}}}&amp;#39;s clients, as well as your point of contact for all of your firm&amp;#39;s needs.&lt;br /&gt;
+&lt;br /&gt;
+We understand how busy your firm is with managing and litigating your cases, and we want to ensure that can remain your focus &amp;mdash; not chasing down information or treatment updates about your client. My responsibility is to ensure that the patient&amp;rsquo;s treatment stays on track, that they have an exceptional experience with us, and that you have all the information you need when you need it.&lt;br /&gt;
+&lt;br /&gt;
+You can call, text, or email me with any requests, including:
+&lt;div style=&quot;margin-left: 40px;&quot;&gt;●&amp;nbsp;&amp;nbsp; &amp;nbsp;Patient treatment updates&lt;br /&gt;
+●&amp;nbsp;&amp;nbsp; &amp;nbsp;Billing requests&lt;br /&gt;
+●&amp;nbsp;&amp;nbsp; &amp;nbsp;Records requests&lt;br /&gt;
+●&amp;nbsp;&amp;nbsp; &amp;nbsp;Patient referrals&lt;/div&gt;
+&lt;br /&gt;
+Or any other questions on your mind!&lt;br /&gt;
+&lt;br /&gt;
+If you need to reach a department directly, please use the following contacts:&lt;br /&gt;
+&lt;br /&gt;
+Billing:
+&lt;div style=&quot;margin-left: 40px;&quot;&gt;●&amp;nbsp;&amp;nbsp; &amp;nbsp;billing@physmed.com&lt;br /&gt;
+●&amp;nbsp;&amp;nbsp; &amp;nbsp;941-921-4884 ext 102&lt;/div&gt;
+&lt;br /&gt;
+Records:
+&lt;div style=&quot;margin-left: 40px;&quot;&gt;●&amp;nbsp;&amp;nbsp; &amp;nbsp;records@physmed.com&lt;br /&gt;
+●&amp;nbsp;&amp;nbsp; &amp;nbsp;941-921-4884 ext 115&lt;/div&gt;
+&lt;br /&gt;
+I would love to buy lunch for your office, meet your team, and answer any questions you may have about PhysMED. Please give me a call at&amp;nbsp;941-921-4884&amp;nbsp;{{{Sender.Extension}}}.&lt;br /&gt;
+&lt;br /&gt;
+Sincerely,&lt;br /&gt;
+{{{Sender.FirstName}}}</value>
+                </componentInstanceProperties>
+                <componentName>contentbuilder:richText</componentName>
+                <identifier>contentbuilder_richText</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>Facet-6731b730-c039-47b8-8587-5026c5d9d65d</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>columnBody</name>
+                    <value>Facet-6731b730-c039-47b8-8587-5026c5d9d65d</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>columnCount</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>columnIndex</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>columnSpacer</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>padding</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>verticalAlign</name>
+                    <value>top</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>width</name>
+                    <value>100%</value>
+                </componentInstanceProperties>
+                <componentName>contentbuilder:column</componentName>
+                <identifier>contentbuilder_column</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>Facet-4bc1b9fa-2eb0-46e2-b1ab-42ba0769cfbe</name>
+        <type>Facet</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>backgroundColor</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>backgroundImageUrl</name>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>columns</name>
+                    <value>Facet-4bc1b9fa-2eb0-46e2-b1ab-42ba0769cfbe</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>verticalAlignment</name>
+                    <value>top</value>
+                </componentInstanceProperties>
+                <componentName>contentbuilder:row</componentName>
+                <identifier>contentbuilder_row</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Case_Manager_1</masterLabel>
+    <template>
+        <name>contentpage:defaultEmailTemplatePageTemplate</name>
+        <properties>
+            <name>backgroundColor</name>
+            <value>#FFFFFF</value>
+        </properties>
+        <properties>
+            <name>backgroundImageUrl</name>
+        </properties>
+        <properties>
+            <name>bodyColor</name>
+            <value>#FFFFFF</value>
+        </properties>
+        <properties>
+            <name>paddingBottom</name>
+            <value>10</value>
+        </properties>
+        <properties>
+            <name>paddingLeft</name>
+            <value>10</value>
+        </properties>
+        <properties>
+            <name>paddingRight</name>
+            <value>10</value>
+        </properties>
+        <properties>
+            <name>paddingTop</name>
+            <value>10</value>
+        </properties>
+        <properties>
+            <name>preheader</name>
+        </properties>
+    </template>
+    <type>EmailTemplatePage</type>
+</FlexiPage>
